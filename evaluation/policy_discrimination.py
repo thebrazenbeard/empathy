@@ -14,6 +14,8 @@ import json
 from empathy_research.policy import Assessment, Evidence, Policy, choose_policy
 
 
+import utils.transport
+import utils.session
 PERSON = "synthetic-person-a"
 OTHER = "synthetic-person-b"
 
